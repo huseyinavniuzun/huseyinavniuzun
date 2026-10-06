@@ -1,4 +1,4 @@
-# Hüseyin Avni Uzun
+# Merhaba
 
 **Günlük sorunlara pratik çözümler arıyorum.**
 
