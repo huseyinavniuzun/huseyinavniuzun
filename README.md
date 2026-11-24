@@ -15,6 +15,7 @@ Yerel web projelerini, dosyaları ve veritabanı araçlarını tek bir panelde t
 ## Diğer çalışmalarım
 
 - **[HAMU Tools](https://github.com/huseyinavniuzun/HAMU-Tools):** Excel'de veri düzenleme, tablo, tarih ve aktarım işlemlerini kolaylaştıran VBA araçları.
+- **[HAMU Offline Icon Pack](https://github.com/huseyinavniuzun/HAMU-Offline-Icon-Pack) · v1.1** — Rapor ve sunumlar için 21 kategoride 700 ikon sunan çevrimdışı katalog. Bu sürümde 42 yeni ikon, sade ve alt simgeli görünümler eklendi. İkonları SVG veya PNG olarak indirebiliyorsunuz.
 - **[Userscripts](https://github.com/huseyinavniuzun/userscripts):** Tarayıcıda karşıma çıkan belirli sorunlara yönelik küçük JavaScript betikleri.
 
 Önce ihtiyacı anlamaya, ardından küçük ve işe yarayan bir çözüm geliştirmeye odaklanıyorum. Kullandıkça gözden geçiriyor, kaynak kodunu ve kullanım bilgisini burada paylaşıyorum.
