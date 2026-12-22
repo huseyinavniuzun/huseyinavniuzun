@@ -14,6 +14,8 @@ Yerel web projelerini, dosyaları ve veritabanı araçlarını tek bir panelde t
 
 ## Diğer çalışmalarım
 
+- [HAMU Excel & Sheets TR-EN](https://github.com/huseyinavniuzun/HAMU-Tools/tree/main/notepad-plus-plus) — Notepad++’ta Türkçe ve İngilizce Excel ve Google E-Tablolar formüllerini renklendirir. [English guide](https://github.com/huseyinavniuzun/HAMU-Tools/tree/main/notepad-plus-plus#english)
+
 - **[HAMU Tools](https://github.com/huseyinavniuzun/HAMU-Tools):** Excel'de veri düzenleme, tablo, tarih ve aktarım işlemlerini kolaylaştıran VBA araçları.
 - **[HAMU Offline Icon Pack](https://github.com/huseyinavniuzun/HAMU-Offline-Icon-Pack) · v1.1** — Rapor ve sunumlar için 21 kategoride 700 ikon sunan çevrimdışı katalog. Bu sürümde 42 yeni ikon, sade ve alt simgeli görünümler eklendi. İkonları SVG veya PNG olarak indirebiliyorsunuz.
 - **[Userscripts](https://github.com/huseyinavniuzun/userscripts):** Tarayıcıda karşıma çıkan belirli sorunlara yönelik küçük JavaScript betikleri.
